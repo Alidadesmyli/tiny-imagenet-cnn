@@ -2,7 +2,7 @@
 
 A PyTorch study of image classification on a ten-class subset of Tiny ImageNet (64×64 RGB images). It builds MLP and CNN baselines and tunes batch size and learning rate. It then designs a compact CNN that beats the baseline CNN by 10 points of validation accuracy with 14× fewer parameters, and improves it further with data augmentation.
 
-This was group coursework for the Neural Computation module at the University of Birmingham Dubai (Fall 2026). I implemented and ran every experiment in the notebook, designed the custom CNN and wrote the analysis. [ASSIGNMENT.md](ASSIGNMENT.md) summarises the brief.
+This was group coursework for the Neural Computation module at the University of Birmingham Dubai (Fall 2026). I implemented and ran every experiment in the notebook, designed the custom CNN and wrote the analysis. [ASSIGNMENT.md](ASSIGNMENT.md) has the assignment specification (paraphrased).
 
 **[Open the notebook](tiny_imagenet_cnn.ipynb)**. If GitHub's preview does not load, use [nbviewer](https://nbviewer.org/github/Alidadesmyli/tiny-imagenet-cnn/blob/main/tiny_imagenet_cnn.ipynb).
 
